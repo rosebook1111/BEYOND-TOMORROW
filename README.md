@@ -3,8 +3,8 @@
 A personal vision website about a greener, kinder future where technology and nature grow together.
 
 ## Run locally
-1. Download and extract this ZIP.
-2. Open the extracted `Beyond-Tomorrow` folder in Visual Studio Code.
+1. Download the files.
+2. Open the `Beyond-Tomorrow` folder in Visual Studio Code.
 3. Open `index.html`.
 4. Right-click inside the editor and choose **Open with Live Server** (if the Live Server extension is installed).
 5. Use the navigation links to visit each page. The menu button opens navigation on smaller screens.
