@@ -14,6 +14,7 @@ A personal vision website about a greener, kinder future where technology and na
 <img width="944" height="401" alt="image" src="https://github.com/user-attachments/assets/94392c14-b2ec-4fd4-b817-42266df27a17" />
 <img width="940" height="403" alt="image" src="https://github.com/user-attachments/assets/f1b133db-3492-42a7-9ace-f8140b81a1af" />
 <img width="939" height="403" alt="image" src="https://github.com/user-attachments/assets/fab82b13-8fe5-4b31-90b2-68ae1e88e598" />
+
 ## Future Page
 <img width="941" height="404" alt="image" src="https://github.com/user-attachments/assets/e33c5e27-a674-42e6-90be-0366395b8b88" />
 <img width="936" height="404" alt="image" src="https://github.com/user-attachments/assets/fb970f8e-b97e-481e-bb63-51de2d688126" />
