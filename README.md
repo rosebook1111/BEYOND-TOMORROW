@@ -2,6 +2,10 @@
 
 A personal vision website about a greener, kinder future where technology and nature grow together.
 
+## Website Screenshot
+<img width="943" height="408" alt="image" src="https://github.com/user-attachments/assets/f32eff60-4a6b-49b1-8f9f-839c402a8a10" />
+
+
 ## Run locally
 1. Download the files.
 2. Open the `Beyond-Tomorrow` folder in Visual Studio Code.
