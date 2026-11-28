@@ -2,7 +2,7 @@
 
 A personal vision website about a greener, kinder future where technology and nature grow together.
 
-## Website Screenshot
+## Website Screenshots
 ## Home Page
 <img width="943" height="408" alt="image" src="https://github.com/user-attachments/assets/f32eff60-4a6b-49b1-8f9f-839c402a8a10" />
 <img width="941" height="404" alt="image" src="https://github.com/user-attachments/assets/d33a6c7e-13d0-4901-83b0-6eedcbfafa44" />
